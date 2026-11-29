@@ -61,6 +61,13 @@
     {"@type": "CollegeOrUniversity", "name": "Embry-Riddle Aeronautical University – Worldwide"}
   ],
   "award": "2025 Miami-Dade County Public Schools Central Region Teacher of the Year",
+  "hasCredential": [{
+    "@type": "EducationalOccupationalCredential",
+    "name": "AI Fluency: Framework and Foundations",
+    "credentialCategory": "Course completion badge",
+    "recognizedBy": {"@type": "Organization", "name": "Anthropic (Claude Academy)"},
+    "url": "https://academy.claude.com/verify/9e479c39d7004d50c819163caf6a2c04"
+  }],
   "sameAs": [
     "https://www.linkedin.com/in/nickacostajr/"
   ]
@@ -167,7 +174,7 @@ a{color:inherit}
 .socials a:hover{background:rgba(255,255,255,.1)}
 .socials svg{width:18px;height:18px}
 .photo{justify-self:center;width:min(300px,72vw);aspect-ratio:4/5;border-radius:20px;overflow:hidden;position:relative;background:linear-gradient(160deg,#2B3A5E,#16203A);box-shadow:0 20px 50px rgba(0,0,0,.35);outline:1px solid rgba(242,182,82,.35);outline-offset:8px}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .photo .initials{position:absolute;inset:0;display:none;place-items:center;font:700 4.5rem/1 var(--head);color:var(--accent)}
 .photo.noimg .initials{display:grid}
 .photo.noimg img{display:none}
@@ -253,6 +260,22 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 footer a{color:#fff}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--navy);color:#fff;padding:12px 18px;border-radius:10px;font-weight:500;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .25s;pointer-events:none;z-index:200}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* LINK CARDS + BADGES */
+.link-card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+.link-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.kicker{font:600 .75rem/1.2 var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text)}
+.go{margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--accent-text)}
+.go svg{width:14px;height:14px}
+.badges{margin-top:32px}
+#in-action .cards{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.badge-list{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
+.badge-list li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.badge-list .b-name{font-weight:600}
+.badge-list .b-meta{color:var(--muted);font-size:.9rem}
+.badge-list .b-links{margin-left:auto;display:flex;gap:8px}
+.badge-list .b-links a{font-size:.85rem;font-weight:600;padding:5px 10px;border-radius:8px;border:1px solid var(--line);text-decoration:none;color:var(--accent-text)}
+.badge-list .b-links a:hover{border-color:var(--accent)}
 </style>
 </head>
 <body>
@@ -262,12 +285,12 @@ footer a{color:#fff}
   <nav class="wrap" aria-label="Primary">
     <a class="brand" href="#top">Nick Acosta <span>Jr.</span></a>
     <ul>
-      <li><a href="#impact">Impact</a></li>
-      <li><a href="#about">About</a></li>
       <li><a href="#trainers">How I Build Trainers</a></li>
       <li><a href="#ai">AI</a></li>
+      <li><a href="#in-action">In Action</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#credentials">Credentials</a></li>
+      <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch color theme">
@@ -309,7 +332,7 @@ footer a{color:#fff}
       </div>
     </div>
     <div class="photo" id="photo">
-      <img src="headshot.jpg" alt="Nick Acosta Jr., headshot" width="600" height="750" fetchpriority="high" onerror="this.parentElement.classList.add('noimg')">
+      <img src="headshot.jpg" alt="Nick Acosta Jr., professional headshot" width="900" height="1230" fetchpriority="high" onerror="this.parentElement.classList.add('noimg')">
       <span class="initials" aria-hidden="true">NA</span>
     </div>
   </div>
@@ -328,26 +351,6 @@ footer a{color:#fff}
       <div class="stat"><div class="num">1,000+ <small>hrs</small></div><p>Drone flight hours (FAA Part 107 + TRUST).</p></div>
       <div class="stat"><div class="num">3,600+</div><p>Professional contacts, plus 5,700+ LinkedIn connections.</p></div>
       <div class="stat award"><div class="num">2025</div><p>Miami-Dade County Public Schools Central Region Teacher of the Year and Francisco R. Walker Teacher of the Year finalist.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 3. ABOUT -->
-<section id="about" class="alt" aria-labelledby="about-h">
-  <div class="wrap about">
-    <div>
-      <p class="sec-label">About</p>
-      <h2 id="about-h">Build a better product and the best students come.</h2>
-      <ul class="facts">
-        <li><b>10</b> years in aviation</li>
-        <li><b>7</b> years teaching</li>
-        <li><b>EN/ES</b> bilingual, English and Spanish</li>
-      </ul>
-    </div>
-    <div>
-      <p>I grew up in a working-class Miami family and came back to my alma mater, Miami Springs 6-12 Preparatory Academy, as Magnet Lead.</p>
-      <p>When Florida expanded school-choice vouchers and nearby schools started losing students, I treated it as a business problem: build a better product and the best students come. That meant programs in aerospace, avionics, logistics and robotics, Embry-Riddle college courses, and internships with real employers.</p>
-      <p>Graduates of our programs go on to earn roughly $60,000–$200,000 a year as managers, supervisors and business owners. I bring 10 years in aviation and 7 years in the classroom to one job: build training that works, then make sure other people can deliver it.</p>
     </div>
   </div>
 </section>
@@ -406,20 +409,54 @@ footer a{color:#fff}
     </div>
     <p class="also">Also use ChatGPT, Gemini and Perplexity.</p>
 
-    <!-- CLAUDE ACADEMY BADGES — hidden until you earn the first one.
-         To show: delete the word "hidden" below and replace the sample <li> with real badges, e.g.
-         <li><span>Badge name · Month Year</span></li> -->
-    <div id="badges" hidden>
-      <h3 style="margin-top:28px">Claude Academy badges</h3>
-      <ul class="links">
-        <li><span>Badge name · Month Year</span></li>
-      </ul>
+    <div class="badges">
+      <h3>Claude Academy (Anthropic) badges</h3>
+      <ul class="badge-list" data-badges></ul>
+    </div>
+  </div>
+</section>
+
+<!-- IN ACTION -->
+<section id="in-action" class="alt" aria-labelledby="action-h">
+  <div class="wrap">
+    <p class="sec-label">In action</p>
+    <h2 id="action-h">See the work</h2>
+    <p class="lead">Live examples from my programs, my tools and my profile.</p>
+    <div class="cards">
+      <a class="card link-card" href="https://www.instagram.com/p/Dfj4eKbKqI9/" target="_blank" rel="noopener">
+        <span class="kicker">Instagram reel · November 2026</span>
+        <h3>Leadership is serving the people you lead</h3>
+        <p>My leadership approach in practice: be the first to arrive and the last to leave, and keep asking, "What do you need from me to make your job easier?"</p>
+        <span class="go">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="card link-card" href="https://miami-logistics-job-board.onrender.com" target="_blank" rel="noopener">
+        <span class="kicker">Web app I built</span>
+        <h3>Miami Logistics Job Board</h3>
+        <p>A live job board that connects students to logistics, aviation and trade employers, backed by a 3,600+ record employer database.</p>
+        <span class="go">Open the job board <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="card link-card" href="https://www.linkedin.com/in/nickacostajr/" target="_blank" rel="noopener">
+        <span class="kicker">LinkedIn</span>
+        <h3>Full experience and credentials</h3>
+        <p>Detailed role history, licenses, honors and the partner and industry work I share with 5,700+ connections.</p>
+        <span class="go">View my LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <div class="card">
+        <span class="kicker">Program sites</span>
+        <h3>Programs I lead</h3>
+        <p>The career and technical programs I run at Miami Springs 6-12 Preparatory Academy.</p>
+        <ul class="links">
+          <li><a href="https://miamispringshawks.net/aerospace-magnet/" target="_blank" rel="noopener">Aerospace Magnet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://miamispringshawks.net/avionics/" target="_blank" rel="noopener">Avionics <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://miamispringshawks.net/business-and-logistics-academy/" target="_blank" rel="noopener">Business &amp; Logistics Academy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- 6. EXPERIENCE -->
-<section id="experience" class="alt" aria-labelledby="exp-h">
+<section id="experience" aria-labelledby="exp-h">
   <div class="wrap">
     <p class="sec-label">Experience</p>
     <h2 id="exp-h">Where I've done it</h2>
@@ -445,10 +482,6 @@ footer a{color:#fff}
           <li>Designed Embry-Riddle's four-course uncrewed aircraft systems (UNSY) dual-enrollment sequence; drone students earned FAA TRUST and placed top three in the TAP South Florida Drone Bucket Challenge.</li>
           <li>Led the SeaPerch team to the SeaPerch International Challenge; launched a Civil Air Patrol cadet squadron and drone team.</li>
         </ul>
-        <ul class="links" aria-label="Program sites">
-          <li><a href="https://miamispringshawks.net/aerospace-magnet/" target="_blank" rel="noopener">Aerospace Magnet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-          <li><a href="https://miamispringshawks.net/avionics/" target="_blank" rel="noopener">Avionics <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-        </ul>
       </li>
       <li class="job">
         <h3>Magnet Lead &amp; CTE Instructor – Business &amp; Logistics Academy</h3>
@@ -459,9 +492,6 @@ footer a{color:#fff}
           <li>Led the academy to NAF Distinguished Academy status; coached the top-ranked JA Stock Market Challenge team in Miami-Dade County.</li>
           <li>Built apprenticeship partnerships with IBEW Local 349 and UA Local 519 contractors (Miller Electric, Douglas Orr Plumbing); advise the SkillsUSA chapter.</li>
           <li>Alumni now work as managers and supervisors earning $60K–$200K in business, logistics and aviation.</li>
-        </ul>
-        <ul class="links" aria-label="Program site">
-          <li><a href="https://miamispringshawks.net/business-and-logistics-academy/" target="_blank" rel="noopener">Business &amp; Logistics Academy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
         </ul>
       </li>
       <li class="job">
@@ -506,6 +536,26 @@ footer a{color:#fff}
   </div>
 </section>
 
+<!-- 3. ABOUT -->
+<section id="about" class="alt about-sec" aria-labelledby="about-h">
+  <div class="wrap about">
+    <div>
+      <p class="sec-label">About me</p>
+      <h2 id="about-h">Build a better product and the best students come.</h2>
+      <ul class="facts">
+        <li><b>10</b> years in aviation</li>
+        <li><b>7</b> years teaching</li>
+        <li><b>EN/ES</b> bilingual, English and Spanish</li>
+      </ul>
+    </div>
+    <div>
+      <p>I grew up in a working-class Miami family and came back to my alma mater, Miami Springs 6-12 Preparatory Academy, as Magnet Lead.</p>
+      <p>When Florida expanded school-choice vouchers and nearby schools started losing students, I treated it as a business problem: build a better product and the best students come. That meant programs in aerospace, avionics, logistics and robotics, Embry-Riddle college courses, and internships with real employers.</p>
+      <p>Graduates of our programs go on to earn roughly $60,000–$200,000 a year as managers, supervisors and business owners. I bring 10 years in aviation and 7 years in the classroom to one job: build training that works, then make sure other people can deliver it.</p>
+    </div>
+  </div>
+</section>
+
 <!-- 7. EDUCATION & CREDENTIALS + 8. LEADERSHIP -->
 <section id="credentials" aria-labelledby="cred-h">
   <div class="wrap">
@@ -519,6 +569,8 @@ footer a{color:#fff}
           <li><strong>B.S. Aeronautics / Business Administration, Minor in Airport Management</strong><span>Embry-Riddle Aeronautical University – Worldwide · GPA 3.79 · May 2014 · Dean's List; Alpha Sigma Lambda</span></li>
           <li><strong>Associate in Arts</strong><span>Miami Dade College</span></li>
         </ul>
+        <h3 style="margin-top:18px">Claude Academy (Anthropic) badges</h3>
+        <ul class="badge-list" data-badges></ul>
         <h3 style="margin-top:18px">Certifications</h3>
         <ul class="plain">
           <li><strong>Florida Professional Educator Certificate</strong><span>Business Education 6–12</span></li>
@@ -587,6 +639,22 @@ footer a{color:#fff}
     root.setAttribute("data-theme",next);
     try{localStorage.setItem(KEY,next);}catch(e){}
   });
+
+
+  /* CLAUDE ACADEMY BADGES — add one line per badge. The list shows in "AI in practice" and "Education & credentials".
+     Fields: name, issued, verify (URL), pdf (file in this folder, or "" if none). Examples to add later:
+     {name:"AI Fluency for Nonprofits", issued:"Month D, YYYY", verify:"https://academy.claude.com/verify/...", pdf:"claude-academy-ai-fluency-nonprofits.pdf"},
+     {name:"AI Fluency for Educators: Facilitator", ...}, {name:"pK–12 AI Fluency: Train the Trainer", ...} */
+  var BADGES=[
+    {name:"AI Fluency: Framework and Foundations", issued:"November 29, 2026", verify:"https://academy.claude.com/verify/9e479c39d7004d50c819163caf6a2c04", pdf:"claude-academy-ai-fluency-framework-foundations.pdf"}
+  ];
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  var html=BADGES.map(function(b){
+    return '<li><span class="b-name">'+esc(b.name)+'</span><span class="b-meta">Claude Academy (Anthropic) · Issued '+esc(b.issued)+'</span>'+
+      '<span class="b-links">'+(b.verify?'<a href="'+esc(b.verify)+'" target="_blank" rel="noopener">Verify</a>':'')+
+      (b.pdf?'<a href="'+esc(b.pdf)+'" target="_blank" rel="noopener">View badge (PDF)</a>':'')+'</span></li>';
+  }).join("");
+  document.querySelectorAll("[data-badges]").forEach(function(ul){ul.innerHTML=html});
 
   /* vCard — phone is assembled at click time so it never appears as text on the page */
   function vcard(){
