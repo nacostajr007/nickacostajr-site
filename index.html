@@ -32,6 +32,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://www.instagram.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
@@ -276,6 +277,25 @@ footer a{color:#fff}
 .badge-list .b-links{margin-left:auto;display:flex;gap:8px}
 .badge-list .b-links a{font-size:.85rem;font-weight:600;padding:5px 10px;border-radius:8px;border:1px solid var(--line);text-decoration:none;color:var(--accent-text)}
 .badge-list .b-links a:hover{border-color:var(--accent)}
+
+/* WORKFORCE */
+.compare{margin-top:28px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface);max-width:760px}
+.cmp-row{display:grid;grid-template-columns:1.6fr 1fr 1.3fr;gap:8px;padding:12px 18px;border-top:1px solid var(--line);align-items:baseline}
+.cmp-row:first-child{border-top:0}
+.cmp-head{background:var(--navy);color:#fff;font:600 .8rem/1.4 var(--head);letter-spacing:.06em;text-transform:uppercase}
+.cmp-row b{font:700 1.35rem/1 var(--head);color:var(--accent-text)}
+.cmp-row small{color:var(--muted)}
+.note{color:var(--muted);font-size:.92rem;max-width:80ch;margin-top:14px}
+.stories{display:grid;gap:16px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.story{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.story p{color:var(--muted);margin:6px 0 0}
+.story blockquote{margin:14px 0 0;padding:0;font-family:var(--head);font-size:1.02rem;line-height:1.45;color:var(--text)}
+.story cite{display:block;font:500 .85rem var(--body);color:var(--muted);margin-top:6px;font-style:normal}
+.sub-h{margin-top:30px}
+.ig-grid{display:grid;gap:16px;margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(326px,1fr));align-items:start}
+.ig-tile .instagram-media{margin:0!important;min-width:0!important;width:100%!important;background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:12px!important}
+.ig-tile .instagram-media a{display:block;padding:18px;font-weight:600;color:var(--accent-text);text-decoration:none}
+@media (max-width:420px){.ig-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -287,6 +307,7 @@ footer a{color:#fff}
     <ul>
       <li><a href="#trainers">How I Build Trainers</a></li>
       <li><a href="#ai">AI</a></li>
+      <li><a href="#workforce">Workforce</a></li>
       <li><a href="#in-action">In Action</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#credentials">Credentials</a></li>
@@ -350,6 +371,7 @@ footer a{color:#fff}
       <div class="stat"><div class="num">1,000+</div><p>Adult learners supported as Embry-Riddle Campus Director.</p></div>
       <div class="stat"><div class="num">1,000+ <small>hrs</small></div><p>Drone flight hours (FAA Part 107 + TRUST).</p></div>
       <div class="stat"><div class="num">3,600+</div><p>Professional contacts, plus 5,700+ LinkedIn connections.</p></div>
+      <div class="stat"><div class="num">75</div><p>Job and internship placements in 2026 (Feb–Oct) on the Miami Dade College × Prologis workforce project, up from 18 in 2025.</p></div>
       <div class="stat award"><div class="num">2025</div><p>Miami-Dade County Public Schools Central Region Teacher of the Year and Francisco R. Walker Teacher of the Year finalist.</p></div>
     </div>
   </div>
@@ -416,19 +438,63 @@ footer a{color:#fff}
   </div>
 </section>
 
+<!-- WORKFORCE: MDC x PROLOGIS -->
+<section id="workforce" aria-labelledby="wf-h">
+  <div class="wrap">
+    <p class="sec-label">Workforce results</p>
+    <h2 id="wf-h">Miami Dade College × Prologis workforce project</h2>
+    <p class="lead">Since July 2025 I've been the consultant for Miami Dade College's School of Global Business, Transportation and Logistics on its Prologis Community Workforce Initiative: I recruit and prepare students, bring in employers, place people in jobs and report outcomes to the funder every month.</p>
+
+    <div class="compare" role="table" aria-label="2025 compared with 2026">
+      <div class="cmp-row cmp-head" role="row"><span role="columnheader">Metric</span><span role="columnheader">2025</span><span role="columnheader">2026 (Feb–Oct)</span></div>
+      <div class="cmp-row" role="row"><span role="cell">Job and internship placements</span><span role="cell">18</span><span role="cell"><b>75</b></span></div>
+      <div class="cmp-row" role="row"><span role="cell">Prologis customers engaged</span><span role="cell">10</span><span role="cell"><b>35</b> <small>(of 59 employers)</small></span></div>
+      <div class="cmp-row" role="row"><span role="cell">Employers that hired participants</span><span role="cell">14</span><span role="cell"><b>25</b></span></div>
+      <div class="cmp-row" role="row"><span role="cell">Forklift credentials earned</span><span role="cell">—</span><span role="cell"><b>20</b></span></div>
+    </div>
+    <p class="note">2026 placements: 20 full-time (average $23.45/hour), 7 internships, and part-time roles; average wage across all placements $18.72/hour. Hiring employers include FedEx Express, FedEx Freight, UPS, DHL Express, Miami International Airport, Publix, City of Miami Beach and Cruiseport Destinations. Source: monthly reports to Prologis; 2025 is the full program year, which I joined in July.</p>
+
+    <div class="stories">
+      <article class="story">
+        <span class="kicker">Student → college leader</span>
+        <h3>Nicole, 19</h3>
+        <p>Earned her forklift certification in my Business &amp; Logistics Academy, then a paid logistics operations internship ($20/hour). Now a first-generation student at Miami Dade College and elected Student Government President for the Hialeah Campus, 2026–27.</p>
+        <blockquote>"The program helped me turn my interest in business into real experience, real leadership, and a future I am proud of."</blockquote>
+      </article>
+      <article class="story">
+        <span class="kicker">Graduate → full-time job</span>
+        <h3>Kassandra, 18</h3>
+        <p>2026 graduate with MSSC CLA, MSSC CLT, forklift and boating certifications; the first female winner of the academy's Best Business &amp; Logistics Student Award. Hired full-time as a logistics coordinator and enrolled at Miami Dade College.</p>
+      </article>
+      <article class="story">
+        <span class="kicker">Employer partner · Prologis customer</span>
+        <h3>Cargo International Consolidators</h3>
+        <p>When this Miami freight forwarder needed warehouse workers in July 2025, I sent two forklift-certified adult students the same day; they interviewed within the week and hired one.</p>
+        <blockquote>"The program connects small logistics businesses like ours with trained, motivated people who are ready to work." <cite>— Company President</cite></blockquote>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- IN ACTION -->
 <section id="in-action" class="alt" aria-labelledby="action-h">
   <div class="wrap">
     <p class="sec-label">In action</p>
     <h2 id="action-h">See the work</h2>
     <p class="lead">Live examples from my programs, my tools and my profile.</p>
+    <h3 class="sub-h">Live from Instagram</h3>
+    <p class="note" style="margin-top:0">Posts from my program accounts, <a href="https://www.instagram.com/msshlogistics/" target="_blank" rel="noopener">@msshlogistics</a> and <a href="https://www.instagram.com/msshaerospace/" target="_blank" rel="noopener">@msshaerospace</a>.</p>
+    <div class="ig-grid" id="igGrid">
+      <div class="ig-tile"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DP3bAdcEe_i/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DP3bAdcEe_i/" target="_blank" rel="noopener">Teaching palletizing step by step — view on Instagram (@msshlogistics) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></blockquote></div>
+      <div class="ig-tile"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DeRXro3liFM/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DeRXro3liFM/" target="_blank" rel="noopener">Students at PortMiami — view on Instagram (@msshlogistics) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></blockquote></div>
+      <div class="ig-tile"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DeOyZbhFvLj/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DeOyZbhFvLj/" target="_blank" rel="noopener">Touring the Miami Dade College North trucking program — view on Instagram (@msshlogistics) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></blockquote></div>
+      <div class="ig-tile"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dd_rSGxqohV/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dd_rSGxqohV/" target="_blank" rel="noopener">Prologis Learning Academy work in class — view on Instagram (@msshlogistics) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></blockquote></div>
+      <div class="ig-tile"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfaP7mNxEsF/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DfaP7mNxEsF/" target="_blank" rel="noopener">Donating a flight simulator to a partner school — view on Instagram (@msshaerospace) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></blockquote></div>
+      <div class="ig-tile"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfA285Wq54O/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DfA285Wq54O/" target="_blank" rel="noopener">JA Stock Market Championship — view on Instagram (@msshlogistics) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></blockquote></div>
+      <div class="ig-tile"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dfj4eKbKqI9/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/Dfj4eKbKqI9/" target="_blank" rel="noopener">Leadership is serving the people you lead — view on Instagram (@msshlogistics) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></blockquote></div>
+    </div>
+    <h3 class="sub-h">More of the work</h3>
     <div class="cards">
-      <a class="card link-card" href="https://www.instagram.com/p/Dfj4eKbKqI9/" target="_blank" rel="noopener">
-        <span class="kicker">Instagram reel · November 2026</span>
-        <h3>Leadership is serving the people you lead</h3>
-        <p>My leadership approach in practice: be the first to arrive and the last to leave, and keep asking, "What do you need from me to make your job easier?"</p>
-        <span class="go">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-      </a>
       <a class="card link-card" href="https://miami-logistics-job-board.onrender.com" target="_blank" rel="noopener">
         <span class="kicker">Web app I built</span>
         <h3>Miami Logistics Job Board</h3>
@@ -473,6 +539,16 @@ footer a{color:#fff}
         </ul>
       </li>
       <li class="job">
+        <h3>Consultant, School of Global Business, Transportation and Logistics</h3>
+        <div class="org">Miami Dade College · Prologis Community Workforce Initiative</div>
+        <span class="when">July 2025 – Present · Miami, FL</span>
+        <ul>
+          <li>Run the college's Prologis-funded workforce project: recruit and onboard students to the Prologis Learning Academy, place them in jobs and internships, and report outcomes to Prologis monthly.</li>
+          <li>Grew placements from 18 in 2025 to 75 in February–October 2026, and Prologis customers engaged from 10 to 35 (of 59 employers).</li>
+          <li>Placed a summer 2026 internship cohort with Miami International Airport, FedEx Express, DHL Express, Expeditors and UPS; 20 participants earned forklift credentials in 2026.</li>
+        </ul>
+      </li>
+      <li class="job">
         <h3>Magnet Lead – Aerospace Magnet, Avionics &amp; ITECH</h3>
         <div class="org">Miami Springs 6-12 Preparatory Academy (Miami-Dade County Public Schools)</div>
         <span class="when">August 2022 – Present</span>
@@ -507,7 +583,6 @@ footer a{color:#fff}
         <ul>
           <li>A consulting company that helps colleges and universities place students in jobs and internships.</li>
           <li>Built and operate the Miami Logistics Job Board web app and a 3,600+ record contact database across logistics, aviation and global trade.</li>
-          <li>Placed a summer 2026 internship cohort with MIA, FedEx Express, DHL Express, Expeditors and UPS.</li>
           <li>Launched dispatching for 10 trucking carriers across the 48 states.</li>
         </ul>
         <ul class="links"><li><a href="https://miami-logistics-job-board.onrender.com" target="_blank" rel="noopener">Miami Logistics Job Board <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li></ul>
@@ -640,6 +715,14 @@ footer a{color:#fff}
     try{localStorage.setItem(KEY,next);}catch(e){}
   });
 
+
+
+  /* Instagram embeds load only when the section scrolls near view (keeps the page fast) */
+  (function(){
+    var grid=document.getElementById("igGrid"); if(!grid) return; var done=false;
+    function load(){ if(done) return; done=true; var sc=document.createElement("script"); sc.async=true; sc.src="https://www.instagram.com/embed.js"; document.body.appendChild(sc); }
+    if("IntersectionObserver" in window){ new IntersectionObserver(function(e,o){ if(e[0].isIntersecting){ load(); o.disconnect(); } },{rootMargin:"600px"}).observe(grid); } else { load(); }
+  })();
 
   /* CLAUDE ACADEMY BADGES — add one line per badge. The list shows in "AI in practice" and "Education & credentials".
      Fields: name, issued, verify (URL), pdf (file in this folder, or "" if none). Examples to add later:
