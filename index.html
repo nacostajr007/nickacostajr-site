@@ -308,6 +308,11 @@ footer a{color:#fff}
 .ig-tile .instagram-media{margin:0!important;min-width:0!important;width:100%!important;background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:12px!important}
 .ig-tile .instagram-media a{display:block;padding:18px;font-weight:600;color:var(--accent-text);text-decoration:none}
 @media (max-width:420px){.ig-grid{grid-template-columns:1fr}}
+
+.proof{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0}
+.proof a{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(201,209,224,.25);color:#fff;font-size:.88rem;font-weight:600;text-decoration:none}
+.proof a:hover{border-color:var(--accent)}
+#claude-academy .badge-list{margin-top:24px}
 </style>
 </head>
 <body>
@@ -317,12 +322,12 @@ footer a{color:#fff}
   <nav class="wrap" aria-label="Primary">
     <a class="brand" href="#top">Nick Acosta <span>Jr.</span></a>
     <ul>
+      <li><a href="#claude-academy">Claude Academy</a></li>
       <li><a href="#trainers">How I Build Trainers</a></li>
       <li><a href="#ai">AI</a></li>
       <li><a href="#workforce">Workforce</a></li>
       <li><a href="#in-action">In Action</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#credentials">Credentials</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -341,6 +346,11 @@ footer a{color:#fff}
       <h1 id="hero-name">Nick Acosta Jr.</h1>
       <p class="headline">Train-the-Trainer &amp; Partner Enablement &nbsp;|&nbsp; AI Fluency for Nonprofits &amp; Educators &nbsp;|&nbsp; Adult Learning Design</p>
       <p class="value">I build training programs that other people deliver well without me in the room.</p>
+      <ul class="proof" aria-label="Highlights">
+        <li><a href="#claude-academy">3 Claude Academy badges</a></li>
+        <li><a href="#workforce">75 job placements in 2026</a></li>
+        <li><a href="#impact">2025 Teacher of the Year</a></li>
+      </ul>
       <div class="btns">
         <button class="btn btn-primary js-vcard" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
@@ -386,6 +396,16 @@ footer a{color:#fff}
       <div class="stat"><div class="num">75</div><p>Job and internship placements in 2026 (Feb–Oct) on the Miami Dade College × Prologis workforce project, up from 18 in 2025.</p></div>
       <div class="stat award"><div class="num">2025</div><p>Miami-Dade County Public Schools Central Region Teacher of the Year and Francisco R. Walker Teacher of the Year finalist.</p></div>
     </div>
+  </div>
+</section>
+
+<!-- CLAUDE ACADEMY -->
+<section id="claude-academy" class="alt" aria-labelledby="ca-h">
+  <div class="wrap">
+    <p class="sec-label">Claude Academy</p>
+    <h2 id="ca-h">Certified in the curriculum I'd be scaling</h2>
+    <p class="lead">I'm working through Anthropic's AI Fluency series myself, the same courses partners would teach. Each badge links to Anthropic's own verification page.</p>
+    <ul class="badge-list" data-badges></ul>
   </div>
 </section>
 
@@ -445,15 +465,11 @@ footer a{color:#fff}
     </div>
     <p class="also">Also use ChatGPT, Gemini and Perplexity.</p>
 
-    <div class="badges">
-      <h3>Claude Academy (Anthropic) badges &amp; courses</h3>
-      <ul class="badge-list" data-badges></ul>
-    </div>
   </div>
 </section>
 
 <!-- WORKFORCE: MDC x PROLOGIS -->
-<section id="workforce" aria-labelledby="wf-h">
+<section id="workforce" class="alt" aria-labelledby="wf-h">
   <div class="wrap">
     <p class="sec-label">Workforce results</p>
     <h2 id="wf-h">Miami Dade College × Prologis workforce project</h2>
@@ -491,7 +507,7 @@ footer a{color:#fff}
 </section>
 
 <!-- IN ACTION -->
-<section id="in-action" class="alt" aria-labelledby="action-h">
+<section id="in-action" aria-labelledby="action-h">
   <div class="wrap">
     <p class="sec-label">In action</p>
     <h2 id="action-h">See the work</h2>
@@ -536,7 +552,7 @@ footer a{color:#fff}
 </section>
 
 <!-- 6. EXPERIENCE -->
-<section id="experience" aria-labelledby="exp-h">
+<section id="experience" class="alt" aria-labelledby="exp-h">
   <div class="wrap">
     <p class="sec-label">Experience</p>
     <h2 id="exp-h">Where I've done it</h2>
@@ -625,26 +641,6 @@ footer a{color:#fff}
   </div>
 </section>
 
-<!-- 3. ABOUT -->
-<section id="about" class="alt about-sec" aria-labelledby="about-h">
-  <div class="wrap about">
-    <div>
-      <p class="sec-label">About me</p>
-      <h2 id="about-h">Build a better product and the best students come.</h2>
-      <ul class="facts">
-        <li><b>10</b> years in aviation</li>
-        <li><b>7</b> years teaching</li>
-        <li><b>EN/ES</b> bilingual, English and Spanish</li>
-      </ul>
-    </div>
-    <div>
-      <p>I grew up in a working-class Miami family and came back to my alma mater, Miami Springs 6-12 Preparatory Academy, as Magnet Lead.</p>
-      <p>When Florida expanded school-choice vouchers and nearby schools started losing students, I treated it as a business problem: build a better product and the best students come. That meant programs in aerospace, avionics, logistics and robotics, Embry-Riddle college courses, and internships with real employers.</p>
-      <p>Graduates of our programs go on to earn roughly $60,000–$200,000 a year as managers, supervisors and business owners. I bring 10 years in aviation and 7 years in the classroom to one job: build training that works, then make sure other people can deliver it.</p>
-    </div>
-  </div>
-</section>
-
 <!-- 7. EDUCATION & CREDENTIALS + 8. LEADERSHIP -->
 <section id="credentials" aria-labelledby="cred-h">
   <div class="wrap">
@@ -658,8 +654,6 @@ footer a{color:#fff}
           <li><strong>B.S. Aeronautics / Business Administration, Minor in Airport Management</strong><span>Embry-Riddle Aeronautical University – Worldwide · GPA 3.79 · May 2014 · Dean's List; Alpha Sigma Lambda</span></li>
           <li><strong>Associate in Arts</strong><span>Miami Dade College</span></li>
         </ul>
-        <h3 style="margin-top:18px">Claude Academy (Anthropic) badges &amp; courses</h3>
-        <ul class="badge-list" data-badges></ul>
         <h3 style="margin-top:18px">Certifications</h3>
         <ul class="plain">
           <li><strong>Florida Professional Educator Certificate</strong><span>Business Education 6–12</span></li>
@@ -684,8 +678,28 @@ footer a{color:#fff}
   </div>
 </section>
 
+<!-- 3. ABOUT -->
+<section id="about" class="alt about-sec" aria-labelledby="about-h">
+  <div class="wrap about">
+    <div>
+      <p class="sec-label">About me</p>
+      <h2 id="about-h">Build a better product and the best students come.</h2>
+      <ul class="facts">
+        <li><b>10</b> years in aviation</li>
+        <li><b>7</b> years teaching</li>
+        <li><b>EN/ES</b> bilingual, English and Spanish</li>
+      </ul>
+    </div>
+    <div>
+      <p>I grew up in a working-class Miami family and came back to my alma mater, Miami Springs 6-12 Preparatory Academy, as Magnet Lead.</p>
+      <p>When Florida expanded school-choice vouchers and nearby schools started losing students, I treated it as a business problem: build a better product and the best students come. That meant programs in aerospace, avionics, logistics and robotics, Embry-Riddle college courses, and internships with real employers.</p>
+      <p>Graduates of our programs go on to earn roughly $60,000–$200,000 a year as managers, supervisors and business owners. I bring 10 years in aviation and 7 years in the classroom to one job: build training that works, then make sure other people can deliver it.</p>
+    </div>
+  </div>
+</section>
+
 <!-- 9. CONTACT -->
-<section id="contact" class="alt contact" aria-labelledby="contact-h">
+<section id="contact" class="contact" aria-labelledby="contact-h">
   <div class="wrap">
     <p class="sec-label">Contact</p>
     <h2 id="contact-h">Let's talk about building your trainer network.</h2>
