@@ -760,13 +760,13 @@ footer a{color:#fff}
     {name:"AI Fluency: Framework and Foundations", issued:"November 29, 2026", verify:"https://academy.claude.com/verify/9e479c39d7004d50c819163caf6a2c04", pdf:"claude-academy-ai-fluency-framework-foundations.pdf"},
     {name:"AI Fluency for Nonprofits", issued:"November 29, 2026", verify:"https://academy.claude.com/badges/576f0a62-9ecf-4f14-a311-ecc1d55873aa", pdf:""},
     {name:"Teaching AI Fluency", issued:"November 29, 2026", verify:"https://academy.claude.com/badges/22b918a3-d834-4ae4-a83f-c2dfc3501f7c", pdf:""},
-    {name:"AI Fluency for pK–12 Train the Trainer", note:"Claude Academy (Anthropic, with the American Federation of Teachers) · Course completed November 2026 · no badge issued", verify:"", course:"https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer", pdf:""}
+    {name:"AI Fluency for pK–12 Train the Trainer", note:"Claude Academy (Anthropic, with the American Federation of Teachers) · Course completed November 2026 · no badge issued", verify:"", course:"https://academy.claude.com/courses/ai-fluency-for-pk-12-train-the-trainer", deck:"ai-fluency-pk12-train-the-trainer-deck.html", pdf:""}
   ];
   function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   var html=BADGES.map(function(b){
     return '<li><span class="b-name">'+esc(b.name)+'</span><span class="b-meta">'+(b.note?esc(b.note):'Claude Academy (Anthropic) · Issued '+esc(b.issued))+'</span>'+
       '<span class="b-links">'+(b.verify?'<a href="'+esc(b.verify)+'" target="_blank" rel="noopener">Verify</a>':'')+
-      (b.pdf?'<a href="'+esc(b.pdf)+'" target="_blank" rel="noopener">View badge (PDF)</a>':'')+(b.course?'<a href="'+esc(b.course)+'" target="_blank" rel="noopener">About the course</a>':'')+'</span></li>';
+      (b.pdf?'<a href="'+esc(b.pdf)+'" target="_blank" rel="noopener">View badge (PDF)</a>':'')+(b.course?'<a href="'+esc(b.course)+'" target="_blank" rel="noopener">About the course</a>':'')+(b.deck?'<a href="'+esc(b.deck)+'" target="_blank" rel="noopener">My facilitator deck</a>':'')+'</span></li>';
   }).join("");
   document.querySelectorAll("[data-badges]").forEach(function(ul){ul.innerHTML=html});
 
