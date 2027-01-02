@@ -145,9 +145,9 @@ a{color:inherit}
 .nav .wrap{display:flex;align-items:center;gap:16px;height:60px}
 .brand{font-family:var(--head);font-weight:700;text-decoration:none;font-size:1.05rem;white-space:nowrap}
 .brand span{color:var(--accent-text)}
-.nav ul{list-style:none;display:flex;gap:4px;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul{list-style:none;display:flex;gap:2px;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
 .nav ul::-webkit-scrollbar{display:none}
-.nav ul a{display:block;padding:8px 10px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);border-radius:8px;white-space:nowrap}
+.nav ul a{display:block;padding:8px 7px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);border-radius:8px;white-space:nowrap}
 .nav ul a:hover{color:var(--text);background:var(--surface-2)}
 .theme-btn{flex:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;display:grid;place-items:center}
 .theme-btn svg{width:18px;height:18px}
@@ -314,6 +314,15 @@ footer a{color:#fff}
 .proof a:hover{border-color:var(--accent)}
 #claude-academy .badge-list{margin-top:24px}
 
+/* BOOK */
+.book{display:grid;gap:32px;align-items:center}
+@media (min-width:760px){.book{grid-template-columns:260px 1fr;gap:48px}}
+.book-cover{display:block;width:min(260px,70vw);border-radius:8px;overflow:hidden;box-shadow:0 16px 40px rgba(31,42,68,.25)}
+.book-cover img{display:block;width:100%;height:auto}
+.book .btns{margin:24px 0 0}
+.book .btn-ghost{border-color:var(--line);color:var(--text)}
+.book .btn-ghost:hover{background:var(--surface-2)}
+
 #pathways .pillars{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 #pathways .pillar{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
 #pathways .pillar .step{color:var(--accent-text,#9A6A12)}
@@ -337,6 +346,7 @@ footer a{color:#fff}
       <li><a href="#in-action">In Action</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#book">Book</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch color theme">
@@ -359,6 +369,7 @@ footer a{color:#fff}
         <li><a href="#workforce">75 job placements in 2026</a></li>
         <li><a href="#pathways">Union &amp; college workforce partnerships</a></li>
         <li><a href="#impact">2025 Teacher of the Year</a></li>
+        <li><a href="#book">Author, The Booster Blueprint</a></li>
       </ul>
       <div class="btns">
         <button class="btn btn-primary js-vcard" type="button">
@@ -742,6 +753,23 @@ footer a{color:#fff}
       <p>I grew up in a working-class Miami family and came back to my alma mater, Miami Springs 6-12 Preparatory Academy, as Magnet Lead.</p>
       <p>When Florida expanded school-choice vouchers and nearby schools started losing students, I treated it as a business problem: build a better product and the best students come. That meant programs in aerospace, avionics, logistics and robotics, Embry-Riddle college courses, and internships with real employers.</p>
       <p>Graduates of our programs go on to earn roughly $60,000–$200,000 a year as managers, supervisors and business owners. I bring 10 years in aviation and 7 years in the classroom to one job: build training that works, then make sure other people can deliver it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book" class="alt" aria-labelledby="book-h">
+  <div class="wrap book">
+    <a class="book-cover" href="https://www.amazon.com/dp/B0HYC6GBLF" target="_blank" rel="noopener"><img src="booster-blueprint-cover.jpg" alt="The Booster Blueprint book cover, view on Amazon" width="560" height="896" loading="lazy"></a>
+    <div>
+      <p class="sec-label">Book</p>
+      <h2 id="book-h">The Booster Blueprint</h2>
+      <p class="lead">How teachers, parents and communities start a school booster club, raise the money and stay compliant.</p>
+      <p>A 108-page guide that takes you through the steps in order: a parent-led board, 501(c)(3) status, the bank account, cash handling, fundraising and the yearly filings. It includes sample bylaws, meeting agendas and cash count sheets.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HYC6GBLF" target="_blank" rel="noopener">Paperback on Amazon</a>
+        <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HYDVQLMM" target="_blank" rel="noopener">Kindle edition</a>
+      </div>
     </div>
   </div>
 </section>
